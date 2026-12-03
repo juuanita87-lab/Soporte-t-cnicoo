@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Servicio de soporte técnico básico para computadoras y redes.">
+  <title>Soporte Técnico | Ricardo Ismael</title>
+  <style>
+    :root { --navy:#10233f; --blue:#1769aa; --cyan:#20b8c8; --light:#f3f7fc; --ink:#203047; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:Arial, Helvetica, sans-serif; color:var(--ink); background:var(--light); line-height:1.6; }
+    header { background:linear-gradient(130deg,var(--navy),#174d78); color:white; padding:22px 7%; display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
+    .brand { font-size:1.2rem; font-weight:700; letter-spacing:.3px; }
+    nav a { color:white; text-decoration:none; margin-left:20px; font-size:.95rem; }
+    nav a:hover { color:#8cecf0; }
+    .hero { padding:78px 7%; color:white; background:linear-gradient(115deg,rgba(10,31,57,.96),rgba(20,100,145,.88)); }
+    .hero-content { max-width:760px; }
+    .tag { display:inline-block; color:#aaf3f3; border:1px solid rgba(170,243,243,.5); border-radius:30px; padding:6px 13px; font-size:.85rem; margin-bottom:18px; }
+    h1 { font-size:clamp(2.1rem,5vw,3.7rem); line-height:1.12; margin-bottom:18px; }
+    .hero p { font-size:1.12rem; max-width:620px; color:#e2edf7; margin-bottom:27px; }
+    .button { display:inline-block; background:var(--cyan); color:#062b3a; padding:12px 20px; border-radius:8px; text-decoration:none; font-weight:700; }
+    .button:hover { background:#70e1e4; }
+    section { padding:58px 7%; }
+    .section-title { text-align:center; margin-bottom:30px; }
+    .section-title h2 { color:var(--navy); font-size:2rem; margin-bottom:8px; }
+    .section-title p { color:#617187; }
+    .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; max-width:1100px; margin:auto; }
+    .card { background:white; padding:25px; border-radius:14px; box-shadow:0 8px 25px rgba(20,48,78,.07); border:1px solid #e7edf5; }
+    .icon { font-size:2rem; margin-bottom:12px; }
+    .card h3 { color:var(--navy); margin-bottom:8px; }
+    .card p { color:#617187; font-size:.96rem; }
+    .about { background:white; }
+    .about-inner { max-width:850px; margin:auto; text-align:center; }
+    .about-inner p { color:#617187; margin-top:12px; }
+    .contact { background:#eaf2fa; }
+    .contact-box { max-width:700px; margin:auto; background:white; padding:30px; text-align:center; border-radius:16px; box-shadow:0 8px 25px rgba(20,48,78,.07); }
+    .phone { font-size:1.6rem; color:var(--blue); font-weight:700; margin:12px 0 20px; }
+    footer { background:var(--navy); color:#d9e5f1; text-align:center; padding:22px 7%; font-size:.9rem; }
+    @media(max-width:600px) { header { align-items:flex-start; } nav a { margin:0 14px 0 0; display:inline-block; } .hero { padding-top:58px; } section { padding:45px 6%; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">🖥️ Soporte Técnico</div>
+    <nav aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="tag">Atención y asistencia técnica</span>
+        <h1>Soluciones tecnológicas para tus equipos</h1>
+        <p>Soporte técnico básico para ayudarte a mantener tus computadoras y dispositivos funcionando correctamente.</p>
+        <a class="button" href="#contacto">Solicitar soporte</a>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <div class="section-title">
+        <h2>Mis servicios</h2>
+        <p>Apoyo técnico para problemas comunes de informática.</p>
+      </div>
+      <div class="services">
+        <article class="card">
+          <div class="icon">🛠️</div>
+          <h3>Mantenimiento básico</h3>
+          <p>Revisión general, limpieza de archivos y recomendaciones para
